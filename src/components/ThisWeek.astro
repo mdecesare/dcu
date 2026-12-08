@@ -29,7 +29,7 @@ const sectionLabel = SECTION_LABELS[section];
 ---
 <section class="tw" id="this-week" data-week-list aria-labelledby="tw-title">
   <div class="tw-h">
-    <h2 id="tw-title">What changed this week</h2>
+    <h2 id="tw-title" data-week-heading>{view.mode === 'latest' ? 'Latest changes' : 'What changed this week'}</h2>
     <p data-week-status>
       {view.mode === 'latest'
         ? <Fragment>Nothing new yet this week ({weekLabel(view.current)}). Latest changes, {weekLabel(view.week)}:</Fragment>

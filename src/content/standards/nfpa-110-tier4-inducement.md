@@ -8,13 +8,13 @@ decision: "Choosing and configuring backup generators where emergency power is c
 check: "Whether any of your emergency power is classified Level 1; whether your Tier 4 engines with SCR can derate or shut down when the emissions system demands it, and how that is managed; which NFPA 110 edition your authority having jurisdiction enforces."
 source: "https://docinfofiles.nfpa.org/files/AboutTheCodes/110/NFPA_110_Proposed_TIA_1950.pdf"
 sourceLabel: "NFPA 110 proposed TIA No. 1950 (PDF)"
-checked: 2026-11-13
+checked: 2026-12-08
 order: 1
 ---
 
-**Where it stands:** public comments closed on 14 October 2026. When we checked on 13 November, NFPA no
-longer listed the proposal as open for comment and had not issued it as an amendment, so a decision is
-pending.
+**Where it stands:** public comments closed on 14 October 2026. When we last checked, on 8 December, NFPA
+no longer listed the proposal as open for comment and had not issued it as an amendment, so a decision is
+still pending.
 
 The proposed amendment adds a paragraph to NFPA 110: "Where used for permanent Level 1 applications,
 EPA-mandated inducement engine shutdowns due to emissions system controls that are required on Tier 4

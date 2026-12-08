@@ -40,6 +40,8 @@ document.querySelectorAll<HTMLElement>('[data-week-list]').forEach((box) => {
   const entries: Entry[] = JSON.parse(data.textContent || '[]');
   const view = weekView(entries.map((e) => e.date), now);
 
+  const heading = box.querySelector<HTMLElement>('[data-week-heading]');
+  if (heading) heading.textContent = view.mode === 'latest' ? 'Latest changes' : 'What changed this week';
   status.textContent = view.mode === 'latest'
     ? `Nothing new yet this week (${weekLabel(view.current)}). Latest changes, ${weekLabel(view.week)}:`
     : `${weekLabel(view.week)} · Monday to Sunday, Eastern time`;

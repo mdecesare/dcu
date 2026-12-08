@@ -8,7 +8,7 @@ status: "In effect"
 summary: "On 10 November 2026 Oakland City Council passed an interim emergency ordinance extending its data center moratorium by ten months and fifteen days from 20 November 2026, to early October 2027. The city may not issue building, grading, use or occupancy permits or other approvals for the construction, operation or development of a data center. Server rooms that serve the building's principal use are exempt only if they rely solely on that use's existing water, HVAC and electrical supply."
 citation: "City of Oakland, interim emergency ordinance extending Ordinance No. 13899 C.M.S. (27-0178), passed 10 November 2026"
 sourceType: G
-order: 1
+order: 2
 ---
 
 **Status:** In effect · extension passed 10 November 2026; runs from 20 November 2026 for ten months and fifteen days, to about 5 October 2027 · **Next:** permanent data center regulations · **Checked:** 13 November 2026

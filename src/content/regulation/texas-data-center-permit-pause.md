@@ -7,7 +7,7 @@ status: "Directed"
 summary: "On 21 September 2026 the governor directed TCEQ to pause the issuance of all permits related to data center projects until ERCOT completes its review. The directive sets no size threshold and does not define a data center project. TCEQ has not said publicly whether the pause reaches air or water authorizations for infrastructure supporting an existing facility's expansion of a few megawatts, or whether applications can still be filed and processed. TCEQ now says applications for its construction, industrial and concrete general stormwater permits are no longer approved automatically and get no provisional coverage: staff review each one for a data center link before authorization."
 citation: "Governor's letter to TCEQ, 21 September 2026"
 sourceType: G
-order: 2
+order: 3
 ---
 
 **Status:** Directed, 21 September 2026 · TCEQ screening construction stormwater applications · **Next:** ERCOT and PUC report due by 10 December 2026 · **Checked:** 13 November 2026
