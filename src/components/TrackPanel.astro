@@ -24,11 +24,18 @@ const lastChange = (section: string) => {
   const dates = changes.filter((c) => c.data.section === section).map((c) => c.data.date.getTime());
   return dates.length ? short(new Date(Math.max(...dates))) : null;
 };
+// Local places count only while their agenda system can actually be read (src/data/local-coverage.json,
+// updated by `python -m localwatch site-coverage`). A place we cannot read is never described as checked.
+const localReadable = localCoverage.places.filter((p) => p.readable !== false).length;
+const localUnreadable = localCoverage.places.length - localReadable;
+const localSince = localCoverage.access?.failing_since
+  ? new Date(`${localCoverage.access.failing_since}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' })
+  : 'recently';
 const stateCount = eiaPrices.states.filter((s) => s.code !== 'DC').length;
 ---
 <section class="tp" aria-labelledby="tp-title">
   <h2 id="tp-title">What we're watching for your facility</h2>
-  <p class="tp-sub">{siteSettings.sourcePagesChecked} source pages and {localCoverage.places.length} city and county governments checked every weekday</p>
+  <p class="tp-sub">{siteSettings.sourcePagesChecked} source pages checked every weekday &middot; {localReadable} of {localCoverage.places.length} city and county governments readable{localUnreadable > 0 && <> (<a href="/regulation#where-we-watch">access problem since {localSince}</a>)</>}</p>
   <div class="tp-tiles">
     <a class="tp-tile" href="/procurement">
       <span class="tp-n">{observations}</span>

@@ -4,183 +4,233 @@
  "places": [
   {
    "name": "Goodyear",
-   "state": "AZ"
+   "state": "AZ",
+   "readable": false
   },
   {
    "name": "Maricopa",
-   "state": "AZ"
+   "state": "AZ",
+   "readable": false
   },
   {
    "name": "Mesa",
-   "state": "AZ"
+   "state": "AZ",
+   "readable": false
   },
   {
    "name": "Phoenix",
-   "state": "AZ"
+   "state": "AZ",
+   "readable": false
   },
   {
    "name": "Fresno",
-   "state": "CA"
+   "state": "CA",
+   "readable": false
   },
   {
    "name": "Oakland",
-   "state": "CA"
+   "state": "CA",
+   "readable": false
   },
   {
    "name": "Sacramento",
-   "state": "CA"
+   "state": "CA",
+   "readable": false
   },
   {
    "name": "San Jose",
-   "state": "CA"
+   "state": "CA",
+   "readable": false
   },
   {
    "name": "Santa Clara",
-   "state": "CA"
+   "state": "CA",
+   "readable": false
   },
   {
    "name": "Denver",
-   "state": "CO"
+   "state": "CO",
+   "readable": false
   },
   {
    "name": "Douglas County",
-   "state": "CO"
+   "state": "CO",
+   "readable": false
   },
   {
    "name": "Miami",
-   "state": "FL"
+   "state": "FL",
+   "readable": false
   },
   {
    "name": "Atlanta",
-   "state": "GA"
+   "state": "GA",
+   "readable": false
   },
   {
    "name": "DeKalb County",
-   "state": "GA"
+   "state": "GA",
+   "readable": false
   },
   {
    "name": "Fulton County",
-   "state": "GA"
+   "state": "GA",
+   "readable": false
   },
   {
    "name": "DuPage County",
-   "state": "IL"
+   "state": "IL",
+   "readable": false
   },
   {
    "name": "Naperville",
-   "state": "IL"
+   "state": "IL",
+   "readable": false
   },
   {
    "name": "Louisville",
-   "state": "KY"
+   "state": "KY",
+   "readable": false
   },
   {
    "name": "Boston",
-   "state": "MA"
+   "state": "MA",
+   "readable": false
   },
   {
    "name": "Baltimore",
-   "state": "MD"
+   "state": "MD",
+   "readable": false
   },
   {
    "name": "Montgomery County",
-   "state": "MD"
+   "state": "MD",
+   "readable": false
   },
   {
    "name": "Detroit",
-   "state": "MI"
+   "state": "MI",
+   "readable": false
   },
   {
    "name": "Minneapolis",
-   "state": "MN"
+   "state": "MN",
+   "readable": false
   },
   {
    "name": "Saint Paul",
-   "state": "MN"
+   "state": "MN",
+   "readable": false
   },
   {
    "name": "Kansas City",
-   "state": "MO"
+   "state": "MO",
+   "readable": false
   },
   {
    "name": "Charlotte",
-   "state": "NC"
+   "state": "NC",
+   "readable": false
   },
   {
    "name": "Mecklenburg County",
-   "state": "NC"
+   "state": "NC",
+   "readable": false
   },
   {
    "name": "Newark",
-   "state": "NJ"
+   "state": "NJ",
+   "readable": false
   },
   {
    "name": "Clark County",
-   "state": "NV"
+   "state": "NV",
+   "readable": false
   },
   {
    "name": "Cincinnati",
-   "state": "OH"
+   "state": "OH",
+   "readable": false
   },
   {
    "name": "Columbus",
-   "state": "OH"
+   "state": "OH",
+   "readable": false
   },
   {
    "name": "Toledo",
-   "state": "OH"
+   "state": "OH",
+   "readable": false
   },
   {
    "name": "Pittsburgh",
-   "state": "PA"
+   "state": "PA",
+   "readable": false
   },
   {
    "name": "Nashville",
-   "state": "TN"
+   "state": "TN",
+   "readable": false
   },
   {
    "name": "Harris County",
-   "state": "TX"
+   "state": "TX",
+   "readable": false
   },
   {
    "name": "Plano",
-   "state": "TX"
+   "state": "TX",
+   "readable": false
   },
   {
    "name": "Round Rock",
-   "state": "TX"
+   "state": "TX",
+   "readable": false
   },
   {
    "name": "San Antonio",
-   "state": "TX"
+   "state": "TX",
+   "readable": false
   },
   {
    "name": "Alexandria",
-   "state": "VA"
+   "state": "VA",
+   "readable": false
   },
   {
    "name": "Loudoun County",
-   "state": "VA"
+   "state": "VA",
+   "readable": true
   },
   {
    "name": "Norfolk",
-   "state": "VA"
+   "state": "VA",
+   "readable": false
   },
   {
    "name": "Richmond",
-   "state": "VA"
+   "state": "VA",
+   "readable": false
   },
   {
    "name": "King County",
-   "state": "WA"
+   "state": "WA",
+   "readable": false
   },
   {
    "name": "Seattle",
-   "state": "WA"
+   "state": "WA",
+   "readable": false
   },
   {
    "name": "Milwaukee",
-   "state": "WI"
+   "state": "WI",
+   "readable": false
   }
- ]
+ ],
+ "access": {
+  "checked": "2026-12-08",
+  "unreadable": 44,
+  "failing_since": "2026-12-07"
+ }
 }
