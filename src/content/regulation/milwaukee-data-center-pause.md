@@ -8,7 +8,7 @@ status: "In effect"
 summary: "Milwaukee's Common Council passed an ordinance on 13 October 2026, signed by the mayor on 14 October, that prohibits establishing new data centers or enlarging existing ones for one year after passage, or until the zoning code is amended to regulate them, whichever comes first. It excludes a computer server room or a facility serving another principal use on the same premises, and does not apply in planned development districts."
 citation: "City of Milwaukee, File 251924 (substitute 2), passed 13 October 2026"
 sourceType: G
-order: 4
+order: 3
 ---
 
 **Status:** In effect · passed by the Common Council 13 October 2026, signed by the mayor 14 October, published 16 October · runs to 13 October 2027 at the latest · **Next:** zoning framework (file 260142), still in committee · **Checked:** 13 November 2026
